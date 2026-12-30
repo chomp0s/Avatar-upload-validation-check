@@ -1,4 +1,4 @@
-# 🖼️ Avatar Upload Validation Assessment (OWASP Juice Shop #28)
+# 🖼️ Avatar Upload Validation Assessment
 
 Security assessment of the avatar upload functionality (`POST /profile/image/file`) covering extension, MIME type.
 
